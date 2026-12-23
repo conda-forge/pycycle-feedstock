@@ -1,13 +1,13 @@
 {% set name = "pyCycle" %}
-{% set version = "4.4.0" %}
-{% set sha256 = "a10aae9e5ca01e317237f41a0f657d977ea9bf8dd938a1289fdfca9919adcf9a" %}
+{% set version = "4.4.1" %}
+{% set sha256 = "d6c21a8c7057b56043f81f132185b22b9603c2ba7173ccd00e4718f4b33ffccb" %}
 
 package:
   name: {{ name | lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/o/om_pycycle/om_pycycle-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/o/om_pycycle/om_pycycle-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
